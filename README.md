@@ -8,7 +8,7 @@ Currently, Coconut Tech is an independent developer studio that works with tech 
 <br>
 Also, Coconut Tech is gathering new ideas for the future. You can recommend some through social links on my GitHub profile!
 <br>
-I own Throttle (throttle.org.uk)
+I own Throttle (throttlesoftware.com)
 <br>
 <a href="https://throttle.org.uk"><img src="https://raw.githubusercontent.com/realthrottle/throttle.org.uk/refs/heads/main/images/no_background_throttle.png" height="90" width="auto"></a>
 <br>
@@ -43,10 +43,10 @@ My other account (@realthrottle) holds my Throttle website. Here are the GitHub 
 ![realthrottle's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=realthrottle&theme=dark&show_icons=true&hide_border=false&layout=compact)
 <br>
 ## Branding Notice
-© 2025 Coconut Tech. All rights reserved.
+© 2026 Coconut Tech. All rights reserved.
 <br>
 Coconut Tech™ is a trademark of Coconut Tech.
 <br>
-The names, logo, site wording and branding may **not** be use without written permission.
+The names, logo, site wording and branding may **not** be used without written permission.
 ## End
 Anyways, thank you for looking at my README. Cya!
