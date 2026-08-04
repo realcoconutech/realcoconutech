@@ -1,4 +1,4 @@
-<a href="https://coconutech.co.uk"><img src="https://raw.githubusercontent.com/realcoconutech/coconutech.co.uk/refs/heads/main/assets/logo.png" height="90" width="auto"></a>
+<a href="https://coconutech.co.uk"><img src="[https://raw.githubusercontent.com/realcoconutech/coconutech.co.uk/refs/heads/main/assets/logo.png](https://github.com/account)" height="90" width="auto"></a>
 # Coconut Tech GitHub
 Welcome to my README!
 ## About me
@@ -10,7 +10,7 @@ Also, Coconut Tech is gathering new ideas for the future. You can recommend some
 <br>
 I own Throttle (throttlesoftware.com)
 <br>
-<a href="https://throttle.org.uk"><img src="https://raw.githubusercontent.com/realthrottle/throttle.org.uk/refs/heads/main/images/no_background_throttle.png" height="90" width="auto"></a>
+<a href="https://throttle.org.uk"><img src="[https://raw.githubusercontent.com/realthrottle/throttle.org.uk/refs/heads/main/images/no_background_throttle.png](https://avatars.githubusercontent.com/u/105448954?v=4)" height="90" width="auto"></a>
 <br>
 I like tech, gaming, coding, sports, working out and talking. 
 <br>
