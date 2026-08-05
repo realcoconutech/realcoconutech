@@ -28,11 +28,5 @@ Coding Languages I'm learning:
 GitHub Stats is not working so they have been removed.
 ## Throttle GitHub stats
 Same here. Same here.
-## Branding Notice
-© 2026 Coconut Tech. All rights reserved.
-<br>
-Coconut Tech™ is a trademark of Coconut Tech.
-<br>
-The logos may **not** be used without written permission.
 ## End
 Anyways, thank you for looking at my README. Cya!
