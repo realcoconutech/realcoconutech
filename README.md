@@ -24,9 +24,5 @@ Coding Languages I'm learning:
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="90" width="auto">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="90" width="auto">
 <img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/python/python-original.svg" height="90" width="auto">
-## GitHub Stats
-GitHub Stats is not working so they have been removed.
-## Throttle GitHub stats
-Same here. Same here.
 ## End
 Anyways, thank you for looking at my README. Cya!
