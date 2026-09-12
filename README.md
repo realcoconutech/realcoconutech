@@ -8,7 +8,7 @@ Currently, Coconut Tech is an independent developer studio that works with tech 
 <br>
 Also, Coconut Tech is gathering new ideas for the future. You can recommend some through social links on my GitHub profile!
 <br>
-I own Throttle (throttlesoftware.com)
+I made Throttle (throttlesoftware.com)
 <br>
 <a href="https://throttle.org.uk"><img src="https://throttle.pages.dev/assets/logo.png" height="90" width="auto"></a>
 <br>
